@@ -2,8 +2,6 @@
 
 ![The World](./images/the-world.png)
 
-{{TOC}}
-
 ### Part 1
 
 01.meet-able.md
