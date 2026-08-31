@@ -1,8 +1,8 @@
 ---
-title: Nor Never Sleep So Well
-alternate-title:
-source: Journal
-date: 10/2010
+title: Two Different One-line Poems and Jesus Christ!? Is Iran just the world's nightmare!?
+created: 13-07-2026
 tags: ["tree","sleep","tasks"]
 ---
-First Line
+I framed you for good
+
+Nobody minds kind messages
