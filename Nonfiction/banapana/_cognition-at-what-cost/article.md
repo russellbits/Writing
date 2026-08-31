@@ -1,6 +1,57 @@
-# Cognition at What Cost?
+---
+title: "Intelligence at What Cost?"
+subtitle: "The Gigawatt Digital Immigrant: A Biophysical Reckoning"
+author: R.E. Warner
+summary: ""
+section: mind_control
+tags:
+created: 2026-06-19
+modified: 2026-07-13
+published: 
+status: draft
+---
+# Intelligence at What Cost?
+
 ## The Gigawatt Digital Immigrant: A Biophysical Reckoning
 
+The "Tokenpocalypse"? Tokenmaxxing? Token caps! What is a manager to do about increasing AI costs per worker? As I have explored before in "The Ghost in the Ledger," "AI is not a magic wand that vaporizes scarcity. It is a revolutionary, energy-intensive technology that replaces the old bottleneck of human cognitive labor with a new bottleneck of raw, biophysical power." We really must take into account that humans are highly contextual and able to take a very high-level view of systems and the physical world, use very little energy (comparatively), and are bad at certain tasks like repetitive checking and scanning or searching large corpus of information. AI (at least our current batch of LLM models) is very bad at context and needs to be fed a lot of it, uses comparatively a lot more energy, but is really good at certain tasks like repetitive checking and scanning or searching large corpus of information.
+
+[Tristan Harris](https://www.tristanharris.com/), an exceptional AI watchman, said, "It's like when you see a data center go up in Virginia and you're sitting there, what you should see is like 10 million digital immigrants that just took 10 million jobs." It's a metaphor designed to make AI labor displacement visceral. Politically legible. The kind of thing that cuts through both the techno-utopianism ("AI will free us from drudgery!") and the hand-wringing ("but what about the workers?"). And like a lot of superlative metaphors, it works because it's not a metaphor.
+
+Let's take Harris literally. Not as rhetoric, but as accounting. What *are* the thermodynamic costs of those "10 million digital immigrants"? What happens when you compare them to the humans they're replacing—not at market wages, but at the substrate level where physics can't be negotiated away? This is going to be some pretty serious back-of-the-napkin math, but the initial results say a lot and more precision can only help the solution for businesses of "How much AI, for whom, and for what?"
+
+## Thermodynamically Calculating Human Labor
+
+[Biophysical Economics ](https://biophyseco.org/biophysical-economics/what-is-biophysical-economics/) says that economies aren't perpetual motion machines. They're thermodynamic systems. Energy and materials flow in from the environment, get transformed, and flow back out as waste heat and entropy. Charles Hall and Kent Klitgaard's *[Energy and the Wealth of Nations](https://amzn.to/3ZRxNqK)* lays this out systematically—economic activity doesn't transcend physics. It runs on it. Full stop. And We can (roughly) calculate the thermodynamic cost of a human cognitive laborer. So let's run the numbers on Harris's digital immigrants, because there's more to this metaphor than meets the mind.
+
+```
+Average Base Salary: $110,000 per year
+Total Compensation Overhead: Benefits, payroll taxes, healthcare, and insurance typically add 30% to 35% to the base salary (often referred to as the "employee burden rate").
+$110,000 × 1.32 = $145,200 / year
+Assuming a standard corporate framework of 250 workdays per year (50 weeks × 5 days):
+Cost per Workday: $145,200 ÷ 250 = $580.80
+Cost per Hour: $580.80 ÷ 8 = $72.60 per hour
+```
+
+2.88 MJ biological energy
+$580.80 total cost
+​	
+ =$201.67 per MJ
+ 
+ $$
+\begin{align}
+\nabla \cdot \mathbf{E} &= \frac{\rho}{\epsilon_0} \\
+\nabla \cdot \mathbf{B} &= 0 \\
+\nabla \times \mathbf{E} &= -\frac{\partial \mathbf{B}}{\partial t} \\
+\nabla \times \mathbf{B} &= \mu_0\mathbf{J} + \mu_0\epsilon_0\frac{\partial \mathbf{E}}{\partial t}
+\end{align}
+$$
+
+
+
+
+
+The Dependency Trap
 [Tristan Harris](https://www.tristanharris.com/) doesn't do hyperbole. The co-founder of the [Center for Humane Technology](https://www.humanetech.com/) and the mind behind *[The Social Dilemma](https://www.thesocialdilemma.com/)* has spent years documenting—with receipts—how digital platforms hollow out human attention and agency. He's not [Alex Jones ranting about frogs](https://www.newsweek.com/alex-jones-infowars-gay-frogs-turning-song-1148859). He's the diagnostic technician explaining which circuit in your brain is being rewired, by whom, and for whose profit.
 
 Which is why when Harris showed up on *[The Prof G Pod](https://podcasts.apple.com/us/podcast/the-ai-dilemma-with-tristan-harris/id1498802610?i=1000740817066)* in December 2024 and dropped this line, people listened: "It's like when you see a data center go up in Virginia and you're sitting there, what you should see is like 10 million digital immigrants that just took 10 million jobs."

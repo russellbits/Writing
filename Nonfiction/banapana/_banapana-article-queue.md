@@ -1,5 +1,7 @@
 # Banapana Article Queue
 
+The iphone is less a phone and more of a behavior modification device like what herbert wiener wrote in cybernetics 
+
 | -- | -- | -- |
 | Date for Publish | Column/Section | Title |
 | -- | -- | _energy_economics_and_LLMs |

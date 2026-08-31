@@ -23,6 +23,7 @@
 
 
 ## Raw Inbox to File
++ The iPhone *is* a CBT machine and we should treat it as such
 + What our emotions are is perception and AI can’t have it. We know we have far more than 5 physical senses--most neurologists would say between 28 and 32. Maybe anger is just feeling your heart race, chemicals release. We certainly know how to reverse engineer this (cannabis, cylocibin)
 + A brief history of hyperbolic language—is it that new?
 + Unsubscribe & Resist: A goodbye note to Simplenote and other subscription services 
