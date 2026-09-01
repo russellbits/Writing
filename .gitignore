@@ -2,6 +2,7 @@
 **/*.acorn
 **/*.tiff
 **/*.sketch
+**/Publish
 Archives/
 Journal/
 Nonfiction/05.collections/banapana/quick-posts/*
