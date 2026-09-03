@@ -4,6 +4,7 @@ The iphone is less a phone and more of a behavior modification device like what 
 
 | -- | -- | -- |
 | Date for Publish | Column/Section | Title |
+| -- | Mind Control | The Proof-of-Human Problem |
 | -- | -- | _energy_economics_and_LLMs |
 | 2026-03-26 | Design Science | Code == Language |
 | 2026-04-03 | Mind Control | It's a Focus Thang |
