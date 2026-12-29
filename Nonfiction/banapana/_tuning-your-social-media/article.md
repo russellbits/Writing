@@ -45,6 +45,8 @@ It is odd to think it, but for many years, developmental psychologists have been
 
 ## Gaming the algorithms
 
+Use an AI agent!
+
 <!-- Back in 1992 or so, I used to use a modem to dial a local computer server that some friends of mine ran—what was known as a bulletin board. There were shared games to play; what is now called MMORPG or some initialism like that. There were places to leave messages and file directories with programs to comb through and download. Nobody called that social media, but it was-highly localized social media—more like a club than the public sprawl that Twitter and Facebook are. And when you are in public as opposed to a private club, you need a couple of tools. One, thick skin. Two, the knowledge that, unlike a public space, you can silence, even delete other people there. -->
 
 
